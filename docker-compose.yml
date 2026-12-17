@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DEMO_DB_PATH: /app/data/demo.sqlite
+    volumes:
+      - demo-data:/app/data
+
+volumes:
+  demo-data:
