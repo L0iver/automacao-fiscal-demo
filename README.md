@@ -1,8 +1,18 @@
 # Automação Fiscal — Demo
 
+[![CI](https://github.com/L0iver/automacao-fiscal-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/L0iver/automacao-fiscal-demo/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Demonstração pública e **100% fictícia** de um serviço de automação de consultas fiscais em lote:
 API FastAPI + SQLite, parser de relatório, comparação entre consultas, geração de alertas e rotinas
 agendáveis.
+
+> Peça irmã da demo de coleta: o [rpa-coleta-demo](https://github.com/L0iver/rpa-coleta-demo)
+> mostra a camada de aquisição resiliente (Playwright, fila assíncrona, retry/backoff e
+> idempotência). Aqui o foco é a API, as regras de negócio, o diff e os alertas.
 
 > Projeto criado para portfólio. Não contém código, dados, credenciais ou regras internas de
 > empregador ou cliente. A "fonte externa" é uma classe Python que gera relatórios sintéticos.
@@ -15,7 +25,7 @@ agendáveis.
 - **Parser** de relatório delimitado por `;`, com valores no padrão brasileiro (`1.234,56`).
 - **Motor de diff** entre a consulta atual e a anterior: novo débito, alteração de status/valor e remoção.
 - **Rotinas** com controle de vencimento por intervalo, executáveis por endpoint ou CLI.
-- **Testes automatizados** (pytest) cobrindo parser, regras de negócio, tratamento de falha e API.
+- **Testes automatizados** (pytest) cobrindo parser, regras de negócio, tratamento de falha e API — **21 testes**.
 - **Docker** e **GitHub Actions** de CI.
 
 ## Arquitetura
